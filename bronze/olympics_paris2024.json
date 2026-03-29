@@ -1,0 +1,44 @@
+{
+  "dataset_name": "Olympics Paris 2024 em Parquet",
+  "source": "raw/olympics_paris2024.csv",
+  "description": "Conversão do arquivo bruto para Parquet.",
+  "fields": [
+    {
+      "name": "country_code",
+      "type": "string",
+      "description": ""
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "description": ""
+    },
+    {
+      "name": "country_long",
+      "type": "string",
+      "description": ""
+    },
+    {
+      "name": "gold_medal",
+      "type": "integer",
+      "description": ""
+    },
+    {
+      "name": "silver_medal",
+      "type": "integer",
+      "description": ""
+    },
+    {
+      "name": "bronze_medal",
+      "type": "integer",
+      "description": ""
+    },
+    {
+      "name": "total",
+      "type": "integer",
+      "description": ""
+    }
+  ],
+  "collection_date": "2026-03-29",
+  "observations": "Camada bronze em formato Parquet."
+}

@@ -1,0 +1,54 @@
+{
+  "dataset_name": "Olympics Histórico",
+  "source": "world_olympedia_olympics_game_medal_tally.csv",
+  "description": "Base histórica com medalhas olímpicas por país e edição.",
+  "fields": [
+    {
+      "name": "year",
+      "type": "integer",
+      "description": ""
+    },
+    {
+      "name": "edition",
+      "type": "string",
+      "description": ""
+    },
+    {
+      "name": "edition_id",
+      "type": "integer",
+      "description": ""
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "description": ""
+    },
+    {
+      "name": "country_noc",
+      "type": "string",
+      "description": ""
+    },
+    {
+      "name": "gold",
+      "type": "integer",
+      "description": ""
+    },
+    {
+      "name": "silver",
+      "type": "integer",
+      "description": ""
+    },
+    {
+      "name": "bronze",
+      "type": "integer",
+      "description": ""
+    },
+    {
+      "name": "total",
+      "type": "integer",
+      "description": ""
+    }
+  ],
+  "collection_date": "2026-03-29",
+  "observations": "Dados brutos organizados na camada raw."
+}

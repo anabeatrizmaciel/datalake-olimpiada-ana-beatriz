@@ -1,0 +1,14 @@
+{
+  "dataset_name": "string",
+  "source": "string",
+  "description": "string",
+  "fields": [
+    {
+      "name": "string",
+      "type": "string",
+      "description": "string"
+    }
+  ],
+  "collection_date": "YYYY-MM-DD",
+  "observations": "string"
+}

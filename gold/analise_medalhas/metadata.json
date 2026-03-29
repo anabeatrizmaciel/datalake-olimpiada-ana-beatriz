@@ -1,0 +1,34 @@
+{
+  "dataset_name": "Resumo de Medalhas Paris 2024",
+  "source": "bronze/olympics_paris2024.parquet",
+  "description": "Dataset analítico com o quadro de medalhas de Paris 2024.",
+  "fields": [
+    {
+      "name": "country",
+      "type": "string",
+      "description": ""
+    },
+    {
+      "name": "gold",
+      "type": "integer",
+      "description": ""
+    },
+    {
+      "name": "silver",
+      "type": "integer",
+      "description": ""
+    },
+    {
+      "name": "bronze",
+      "type": "integer",
+      "description": ""
+    },
+    {
+      "name": "total",
+      "type": "integer",
+      "description": ""
+    }
+  ],
+  "collection_date": "2026-03-29",
+  "observations": "Camada gold com ranking final e visualização."
+}
